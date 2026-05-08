@@ -1,35 +1,59 @@
 body {
-  font-family: Arial;
-  background: linear-gradient(to right, #4facfe, #00f2fe);
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
   display: flex;
   justify-content: center;
   align-items: center;
   height: 100vh;
   margin: 0;
+  transition: 0.5s;
 }
 
 .container {
-  background: white;
-  padding: 20px;
-  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 20px;
   text-align: center;
-  width: 300px;
+  width: 350px;
+  color: white;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
 }
 
 input {
-  padding: 10px;
+  padding: 12px;
   width: 80%;
+  border-radius: 10px;
+  border: none;
   margin-bottom: 10px;
 }
 
 button {
-  padding: 10px 15px;
-  background: #007BFF;
-  color: white;
+  padding: 10px;
   border: none;
+  border-radius: 10px;
+  margin: 5px;
   cursor: pointer;
 }
 
-button:hover {
-  background: #0056b3;
+#temp {
+  font-size: 30px;
+}
+
+#condition img {
+  width: 90px;
+}
+
+#forecast {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+/* 🌙 Dark Mode */
+body.dark {
+  background: #1e1e1e;
+}
+
+body.dark .container {
+  background: rgba(0,0,0,0.5);
 }
